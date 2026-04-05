@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Rock Paper Scissors</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="style.css">
+		<script type="text/javascript" src="script.js" defer></script>
+	</head>
+	<body>
+		<div id="container">
+			<h1> Rock Paper Scissors </h1>
+			
+			<button id="rockButton" onclick="jsRockBtn();" class="css-btn"><img src="images/rock.png" class="img-class"></button>
+			
+			<button id="paperButton" onclick="jsPaperBtn();" class="css-btn"><img src="images/paper.png" class="img-class"></button>
+			
+			<button id="scissorsButton" onclick="jsScissorsBtn();" class="css-btn"><img src="images/scissors.png" class="img-class"></button>
+		
+			<h3 id="resultElem"></h3>
+			<p id="movesElem"></p>
+			<h4 id="scoreElem"></h4>
+			
+			<div class="reset-and-autoPlay">
+			
+			<button id="resetButton">Reset Score</button>
+			<button id="autoPlayButton" class="jsAutoPlay" onclick="autoPlay();">Auto Play</button>
+			
+			</div>
+		</div>
+	</body>
+</html>
